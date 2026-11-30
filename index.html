@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Moaon - Privacy Policy</title>
+<style>
+  :root {
+    font-family: -apple-system, BlinkMacSystemFont,
+      "Segoe UI", "Malgun Gothic", Arial, sans-serif;
+    color-scheme: light dark;
+  }
+  body {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 32px 22px 80px;
+    line-height: 1.8;
+    font-size: 15px;
+    overflow-wrap: break-word;
+  }
+  h1 { font-size: 27px; line-height: 1.4; }
+  h2 { font-size: 19px; margin-top: 32px; }
+  h3 { font-size: 16px; margin-top: 20px; }
+  p, li { margin-bottom: 10px; }
+  ul { padding-left: 24px; }
+  a { color: #397de8; }
+  .meta { opacity: 0.7; font-size: 14px; }
+  .lang-nav { margin: 20px 0 32px; }
+  .lang-nav a { margin-right: 22px; }
+  .separator {
+    border: none;
+    border-top: 1px solid #8885;
+    margin: 55px 0;
+  }
+  footer {
+    margin-top: 45px;
+    font-size: 13px;
+    opacity: 0.7;
+  }
+</style>
+</head>
+<body>
+
+<nav class="lang-nav">
+  <a href="#ko">한국어</a>
+  <a href="#en">English</a>
+</nav>
+
+<section id="ko">
+
+<h1>Moaon(모아온) 개인정보처리방침</h1>
+<p class="meta">
+  시행일: 2026년 11월 30일<br>
+  적용 앱 버전: Moaon 1.0.22
+</p>
+
+<p>
+Moaon(이하 "앱")은 명함, 문서, 결제 카드, 스크랩(링크·스크린샷), 사진메모를
+촬영하거나 가져와 기기 안에 보관하고 찾아볼 수 있게 하는 Android 애플리케이션입니다.
+본 개인정보처리방침은 앱이 사용자 및 기기 정보를 어떻게 접근, 사용, 저장 및 처리하는지 설명합니다.
+</p>
+
+<h2>1. 기본 원칙</h2>
+
+<ul>
+  <li>앱은 회원가입이나 개발자가 운영하는 사용자 계정 서버를 제공하지 않습니다.</li>
+  <li>사용자가 보관한 내용(명함, 문서, 카드, 스크랩, 사진메모와 그 메모)은 기기 안에만 저장되며,
+    개발자에게 전송되지 않습니다.</li>
+  <li>앱에는 광고 SDK나 사용 행동 분석 SDK가 포함되어 있지 않습니다.</li>
+</ul>
+
+<h2>2. 앱이 처리하는 정보</h2>
+
+<ul>
+  <li>
+    <strong>명함:</strong> 촬영하거나 가져온 명함 사진과, 사진에서 읽은 이름·회사·직책·연락처·주소 등의 항목.
+  </li>
+  <li>
+    <strong>문서:</strong> 스캔하거나 가져온 문서의 페이지 사진, PDF 원본, 사진에서 읽은 글자.
+  </li>
+  <li>
+    <strong>카드(결제 카드):</strong> 카드 사진과 카드에서 읽은 카드번호, 유효기간, 명의, CVC 등 사용자가 저장한 항목.
+    카드 보관함은 생체인식 또는 화면 잠금으로만 열 수 있습니다.
+  </li>
+  <li>
+    <strong>스크랩:</strong> 사용자가 다른 앱에서 공유한 링크의 웹페이지 캡처, 링크 주소,
+    사용자가 고른 스크린샷과 그 사진에서 읽은 글자.
+  </li>
+  <li>
+    <strong>사진메모:</strong> 앱에서 촬영하거나 가져온 사진과 사용자가 적은 메모.
+  </li>
+  <li>
+    <strong>정리 정보:</strong> 제목, 메모, 폴더, 정렬 및 보기 방식, 화면 테마 등 사용자 설정.
+  </li>
+</ul>
+
+<h2>3. 기기 안에서의 처리 (글자 인식과 AI)</h2>
+
+<p>
+사진의 글자 인식과 항목 분류·제목·요약은 모두 기기 안에서 처리됩니다.
+</p>
+<ul>
+  <li><strong>글자 인식:</strong> Google ML Kit 텍스트 인식(기기 내 모델), Tesseract, PaddleOCR(ONNX Runtime)을 사용합니다.</li>
+  <li><strong>AI 분류·제목·요약:</strong> 기기에 내장된 Gemini Nano(ML Kit GenAI)를 사용합니다. 분석할 글자와 사진은 기기 밖으로 보내지 않습니다.</li>
+  <li><strong>문서 스캐너:</strong> 사용자가 선택한 경우 Google Play 서비스의 문서 스캐너 화면을 열어 촬영합니다.</li>
+</ul>
+<p>
+Google ML Kit 및 Google Play 서비스는 기능 제공과 개선을 위해 기기 정보, 기능 사용 통계, 오류 정보 등
+일반적인 진단 정보를 Google에 보낼 수 있습니다. 이러한 정보에는 사용자가 촬영한 사진이나 읽은 글자 내용이
+포함되지 않으며, 그 처리는 Google의 개인정보처리방침을 따릅니다.
+</p>
+
+<h2>4. 앱 권한 및 사용 목적</h2>
+
+<ul>
+  <li><strong>카메라:</strong> 명함, 문서, 카드, 사진메모를 촬영하기 위해 사용합니다.</li>
+  <li><strong>사진 및 동영상(미디어):</strong> 사용자가 고른 사진·스크린샷을 가져오고,
+    사용자가 켠 경우 새 스크린샷을 감지해 저장 여부를 묻기 위해 사용합니다.</li>
+  <li><strong>미디어 관리:</strong> 사용자가 설정에서 켠 경우, 저장한 스크린샷 원본을 정리(이동)하기 위해 사용합니다.</li>
+  <li><strong>알림, 포그라운드 서비스, 부팅 완료 알림:</strong> 스크린샷 감지 기능이 켜져 있는 동안 동작을 유지하고,
+    기기 재시작 후 다시 시작하기 위해 사용합니다.</li>
+  <li><strong>생체인식:</strong> 카드 보관함을 열 때 본인 확인에 사용합니다. 생체 정보 자체는 Android가 처리하며 앱은 접근하지 않습니다.</li>
+  <li><strong>다른 앱 위에 표시:</strong> 사용자가 요청한 경우 카드 정보를 1분 동안 다른 앱 위에 띄워 보여 주기 위해 사용합니다.</li>
+  <li><strong>인터넷:</strong> 아래 5항의 경우에만 사용합니다.</li>
+</ul>
+<p>
+사용자는 Android 시스템 설정에서 허용된 권한을 언제든지 변경하거나 철회할 수 있습니다.
+</p>
+
+<h2>5. 인터넷 통신</h2>
+
+<h3>5.1 공유받은 링크 열기</h3>
+<p>
+사용자가 다른 앱에서 링크를 공유하면, 앱은 그 웹페이지를 앱 안의 웹 화면(WebView)으로 불러와 사용자가 화면을 캡처할 수 있게 합니다.
+이때 해당 웹사이트는 일반적인 웹 접속처럼 IP 주소 등 연결 정보와 자체 쿠키를 처리할 수 있으며, 그 처리는 각 웹사이트의
+개인정보처리방침을 따릅니다. 앱은 제3자 쿠키를 허용하지 않습니다.
+</p>
+
+<h3>5.2 웹 광고 차단 목록</h3>
+<p>
+사용자가 설정에서 웹 광고 차단을 켜고 필터 목록 주소를 입력한 경우에만, 앱은 그 주소에서 목록 파일을 내려받습니다.
+이 요청에는 사용자의 보관 내용이 포함되지 않습니다.
+</p>
+
+<h2>6. 데이터 저장, 암호화 및 백업</h2>
+
+<ul>
+  <li>보관한 내용은 Android의 앱 전용 저장 공간에 저장되며, Android 키스토어의 키로 암호화(AES-GCM)됩니다.</li>
+  <li>앱은 Android 시스템 백업을 허용하지 않습니다(Google 또는 제조사 백업에 포함되지 않음).</li>
+  <li>"정식 앱으로 보내기" 기능은 같은 기기 안에서 같은 개발자의 Moaon 앱끼리만 데이터를 옮기며, 외부로 전송하지 않습니다.</li>
+  <li>사용자가 직접 다른 앱으로 연 내용(예: 링크 원본 열기, 명함의 전화·문자·메일·지도 열기)은 그 앱의 방침을 따릅니다.</li>
+</ul>
+
+<h2>7. 데이터 공유 및 제3자 제공</h2>
+
+<p>
+앱은 사용자의 보관 내용을 개발자나 제3자에게 판매하거나 제공하지 않습니다.
+위 3항(Google ML Kit 및 Play 서비스의 진단 정보)과 5항(사용자가 연 웹사이트, 사용자가 지정한 필터 목록 주소)의 경우에만
+해당 서비스 제공자가 일반적인 연결 정보를 처리할 수 있습니다.
+</p>
+
+<h2>8. 데이터 보관 및 삭제</h2>
+
+<ul>
+  <li>항목을 삭제하면 휴지통으로 옮겨지며, 7일 뒤 완전히 삭제됩니다. 휴지통에서 바로 완전히 지울 수도 있습니다.</li>
+  <li>모든 데이터를 지우려면 설정 → 애플리케이션 → Moaon → 저장공간 → 데이터 삭제, 또는 앱을 삭제합니다.</li>
+  <li>기기의 화면 잠금을 해제(삭제)하면 Android가 카드 보관함의 키를 삭제하므로, 저장한 카드는 더 이상 열 수 없습니다.</li>
+</ul>
+
+<h2>9. 아동의 개인정보</h2>
+<p>
+앱은 아동을 대상으로 하지 않으며, 아동의 개인정보를 의도적으로 수집하지 않습니다.
+</p>
+
+<h2>10. 데이터 보안</h2>
+<p>
+앱은 앱 전용 저장 공간, Android 키스토어 기반 암호화, 카드 보관함의 생체인식 잠금, 카드 화면의 화면 캡처 방지를 사용합니다.
+다만 어떠한 저장 방식도 절대적인 보안을 보장할 수는 없으므로, 기기의 화면 잠금을 설정해 사용하시기 바랍니다.
+</p>
+
+<h2>11. 개인정보처리방침 변경</h2>
+<p>
+앱의 기능이나 데이터 처리 방식이 바뀌면 본 방침을 수정할 수 있으며, 변경된 방침은 이 페이지에 게시합니다.
+</p>
+
+<h2>12. 개발자 및 문의처</h2>
+<p>
+앱 이름: Moaon(모아온)<br>
+개발자: jshik<br>
+이메일: <a href="mailto:jshik@snu.ac.kr">jshik@snu.ac.kr</a>
+</p>
+<p>
+개인정보 처리 및 앱 기능에 대한 문의는 위 이메일로 연락할 수 있습니다.
+</p>
+
+</section>
+
+<hr class="separator">
+
+<section id="en" lang="en">
+
+<h1>Moaon Privacy Policy</h1>
+<p class="meta">
+  Effective date: November 30, 2026<br>
+  Applicable version: Moaon 1.0.22
+</p>
+
+<p>
+Moaon ("the App") is an Android application for capturing or importing business cards, documents, payment cards,
+scraps (shared links and screenshots) and photo memos, and keeping them on the device to browse and search.
+This Privacy Policy explains how the App accesses, uses, stores and processes user and device data.
+</p>
+
+<h2>1. Principles</h2>
+<ul>
+  <li>The App has no sign-up and no developer-operated user account server.</li>
+  <li>What you keep in the App (cards, documents, payment cards, scraps, photo memos and their notes) is stored only on
+    your device and is not sent to the developer.</li>
+  <li>The App contains no advertising or behavioral analytics SDKs.</li>
+</ul>
+
+<h2>2. Information the App Processes</h2>
+<ul>
+  <li><strong>Business cards:</strong> card photos and the fields read from them (name, company, title, contacts, address).</li>
+  <li><strong>Documents:</strong> page photos, original PDFs and the text read from them.</li>
+  <li><strong>Payment cards:</strong> card photos and the details you save (card number, expiry, holder, CVC and so on).
+    The card vault opens only with biometrics or the screen lock.</li>
+  <li><strong>Scraps:</strong> captures of web pages you share to the App, their addresses, screenshots you choose and
+    the text read from them.</li>
+  <li><strong>Photo memos:</strong> photos taken or imported in the App and the notes you write.</li>
+  <li><strong>Organisation and settings:</strong> titles, memos, folders, sort and view choices, theme and other settings.</li>
+</ul>
+
+<h2>3. On-Device Processing (Text Recognition and AI)</h2>
+<p>
+Text recognition, field classification, titles and summaries are all processed on the device.
+</p>
+<ul>
+  <li><strong>Text recognition:</strong> Google ML Kit Text Recognition (on-device models), Tesseract and PaddleOCR (ONNX Runtime).</li>
+  <li><strong>AI classification, titles and summaries:</strong> Gemini Nano (ML Kit GenAI) built into the device. The text and
+    photos analysed do not leave the device.</li>
+  <li><strong>Document scanner:</strong> when you choose it, the App opens the Google Play services document scanner.</li>
+</ul>
+<p>
+Google ML Kit and Google Play services may send general diagnostic information (such as device information, feature usage
+statistics and error reports) to Google to provide and improve their features. This does not include your photos or the text
+read from them, and is processed under Google's privacy policy.
+</p>
+
+<h2>4. Permissions and Their Purposes</h2>
+<ul>
+  <li><strong>Camera:</strong> to photograph business cards, documents, payment cards and photo memos.</li>
+  <li><strong>Photos and media:</strong> to import photos and screenshots you choose and, if you turn it on, to notice new
+    screenshots and ask whether to save them.</li>
+  <li><strong>Media management:</strong> if you turn it on in settings, to tidy (move) the original of a saved screenshot.</li>
+  <li><strong>Notifications, foreground service, boot completed:</strong> to keep screenshot detection running while it is on and
+    restart it after the device restarts.</li>
+  <li><strong>Biometrics:</strong> to confirm it is you when opening the card vault. Biometric data is handled by Android; the App
+    has no access to it.</li>
+  <li><strong>Display over other apps:</strong> when you ask, to show a card's details over other apps for one minute.</li>
+  <li><strong>Internet:</strong> only for the cases in section 5.</li>
+</ul>
+<p>You can change or revoke granted permissions at any time in Android settings.</p>
+
+<h2>5. Network Communication</h2>
+<h3>5.1 Opening Shared Links</h3>
+<p>
+When you share a link to the App, it loads that web page in an in-app web view so you can capture it. The website may process
+ordinary connection information such as your IP address and its own cookies, as with any visit, under its own privacy policy.
+The App does not allow third-party cookies.
+</p>
+<h3>5.2 Web Ad-Block Lists</h3>
+<p>
+Only if you turn on web ad blocking in settings and enter filter list addresses does the App download those list files. These
+requests contain nothing you have kept in the App.
+</p>
+
+<h2>6. Storage, Encryption and Backups</h2>
+<ul>
+  <li>Kept items are stored in Android app-private storage and encrypted (AES-GCM) with keys held in the Android Keystore.</li>
+  <li>Android system backup is disabled for the App (nothing is included in Google or manufacturer backups).</li>
+  <li>"Send to the regular app" moves data only between the developer's Moaon apps on the same device; nothing is sent off the device.</li>
+  <li>Anything you open in another app yourself (for example a link's original page, or calling, texting, mailing or mapping from a card) follows that app's policy.</li>
+</ul>
+
+<h2>7. Data Sharing</h2>
+<p>
+The App does not sell or provide your kept content to the developer or any third party. Only in the cases of section 3 (diagnostics
+of Google ML Kit and Play services) and section 5 (websites you open, filter list addresses you enter) may those providers process
+ordinary connection information.
+</p>
+
+<h2>8. Retention and Deletion</h2>
+<ul>
+  <li>Deleted items move to the trash and are removed for good after 7 days; you can also remove them from the trash at once.</li>
+  <li>To remove all data: Android Settings → Apps → Moaon → Storage → Clear data, or uninstall the App.</li>
+  <li>If you remove the device's screen lock, Android deletes the card vault's key and saved payment cards can no longer be opened.</li>
+</ul>
+
+<h2>9. Children</h2>
+<p>The App is not directed to children and does not knowingly collect children's personal information.</p>
+
+<h2>10. Security</h2>
+<p>
+The App uses app-private storage, Android Keystore-based encryption, a biometric lock for the card vault and screenshot
+protection on card screens. No storage method can guarantee absolute security; please keep a screen lock on your device.
+</p>
+
+<h2>11. Changes to This Policy</h2>
+<p>This policy may be updated when the App's features or data processing change. Updates will be published on this page.</p>
+
+<h2>12. Developer and Contact</h2>
+<p>
+Application: Moaon<br>
+Developer: jshik<br>
+Email: <a href="mailto:jshik@snu.ac.kr">jshik@snu.ac.kr</a>
+</p>
+<p>For questions about privacy or the App's features, please contact the email above.</p>
+
+</section>
+
+<footer>
+  Moaon &copy; 2026 jshik. All rights reserved.
+</footer>
+
+</body>
+</html>
